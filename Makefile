@@ -8,4 +8,4 @@ package:
 		--authors=Retropikzel foo/bar.sld
 
 index:
-	snow-chibi git-index foo-bar-${VERSION}.tgz
+	snow-chibi git-index --use-ssh-url? t foo-bar-${VERSION}.tgz
